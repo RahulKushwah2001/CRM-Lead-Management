@@ -1,6 +1,21 @@
+
+# Node.js
 node_modules/
 dist/
+
+# Python
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
