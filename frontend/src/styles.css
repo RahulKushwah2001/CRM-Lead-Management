@@ -1,0 +1,57 @@
+body {
+  background: #f4f6f5;
+}
+
+.kpi-value {
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.lead-name {
+  font-weight: 600;
+}
+
+.lead-sub {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+/* Status dropdowns are tinted by status so the table can be scanned quickly */
+.status-select {
+  font-weight: 600;
+  min-width: 130px;
+}
+.status-new {
+  color: #0b5ed7;
+  background-color: #e7f0ff;
+  border-color: #b6d0fb;
+}
+.status-follow-up {
+  color: #8a5a00;
+  background-color: #fff4d6;
+  border-color: #f3d98b;
+}
+.status-interested {
+  color: #087990;
+  background-color: #e0f6fb;
+  border-color: #9eddeb;
+}
+.status-converted {
+  color: #146c43;
+  background-color: #e1f5ea;
+  border-color: #a3d9bc;
+}
+
+.assign-select {
+  min-width: 150px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 8px;
+}
